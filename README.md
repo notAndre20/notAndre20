@@ -24,10 +24,10 @@
 </p>
 
 <h2 align="center">Stats:</h2>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=notAndre20&theme=dark" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=notAndre20&theme=dark" align="center"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notAndre20 &layout=compact&theme=dark" />
+   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=notAndre20&layout=compact&theme=dark" />
 </p>
 
 <p align="center">
