@@ -21,14 +21,10 @@
   <img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" />
   <img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" />
   <br>
-  <!-- Badge di Codewars (sostituisci TUO_USERNAME) -->
-  <img src="https://www.codewars.com/users/notAndre20 /badges/micro" />
 </p>
 
 <h2 align="center">Stats:</h2>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=notAndre20 &theme=dark" />
-</p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=notAndre20&theme=dark" />
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notAndre20 &layout=compact&theme=dark" />
