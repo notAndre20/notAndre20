@@ -23,7 +23,7 @@
   <br>
 </p>
 
-<h2 align="center">Stats:</h2>
+<!-- <h2 align="center">Stats:</h2>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=notAndre20&theme=dark" align="center"/>
 
 <p align="center">
@@ -32,4 +32,4 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/notAndre20 /notAndre20 /output/github-contribution-grid-snake-dark.svg" />
-</p>
+</p> -->
